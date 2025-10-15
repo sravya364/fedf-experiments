@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>runExpression + Arrow vs Anonymous Function</title>
+  <style>
+    button {
+      margin: 8px;
+      padding: 10px 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>runExpression Function Demo</h2>
+
+  <button onclick="runExpression(function() { return 'Anonymous function ran!'; })">
+    Run Anonymous Function
+  </button>
+
+  <button onclick="runExpression(() => 'Arrow function ran!')">
+    Run Arrow Function
+  </button>
+
+  <p id="result"></p>
+
+  <script>
+    // runExpression takes a function as a parameter and runs it
+    function runExpression(callback) {
+      const output = callback(); // run the passed function
+      document.getElementById("result").textContent = output;
+    }
+  </script>
+
+</body>
+</html>
