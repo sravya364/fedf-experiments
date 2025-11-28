@@ -1,12 +1,163 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fedf</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <meta
+      name="description"
+      content="Elections-Voting Portal: Secure online voter registration and verification platform."
+    />
+    <meta name="author" content="Elections Portal Team" />
+
+    <title>🗳 Elections-Voting Portal</title>
+    <link rel="icon" type="image/png" href="/vote-icon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+        color: white;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      /* Navigation Bar */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 60px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+      }
+
+      .nav-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 40px;
+        font-weight: 500;
+        font-size: 1rem;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: white;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: #facc15; /* soft yellow hover */
+      }
+
+      /* Center Content */
+      .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 100vh;
+        padding: 0 20px;
+      }
+
+      .hero h1 {
+        font-size: 3.2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #fff;
+        text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .hero p {
+        max-width: 600px;
+        font-size: 1.2rem;
+        line-height: 1.6;
+        color: #f3f4f6;
+      }
+
+      /* Background Circles */
+      .circle1,
+      .circle2 {
+        position: absolute;
+        border-radius: 50%;
+        opacity: 0.15;
+        filter: blur(100px);
+        animation: float 8s ease-in-out infinite alternate;
+      }
+
+      .circle1 {
+        background: #ec4899;
+        width: 350px;
+        height: 350px;
+        top: 100px;
+        left: -100px;
+      }
+
+      .circle2 {
+        background: #facc15;
+        width: 400px;
+        height: 400px;
+        bottom: -100px;
+        right: -100px;
+      }
+
+      @keyframes float {
+        from {
+          transform: translateY(0px);
+        }
+        to {
+          transform: translateY(30px);
+        }
+      }
+    </style>
   </head>
+
   <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-title">🗳 Elections-Voting</div>
+      <div class="nav-links">
+        <a href="/signup">Sign Up</a>
+        <a href="/login">Sign In</a>
+        <a href="/about">About Us</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+      <h1>Welcome to Elections-Voting Portal</h1>
+      <p>
+        A secure, transparent, and smart digital platform for online voter registration,
+        Aadhaar verification, and eligibility confirmation. Empowering democracy
+        with technology.
+      </p>
+    </div>
+
+    <!-- Background Circles -->
+    <div class="circle1"></div>
+    <div class="circle2"></div>
+
+    <!-- React Mount -->
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
